@@ -1,0 +1,35 @@
+<div class="zoho-container">
+
+  <div class="header">
+    <h2>Employees</h2>
+    <button class="add-btn" (click)="addemployepage()">Add Employee</button>
+  </div>
+
+  <table class="zoho-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Employee Name</th>
+        <th>Role</th>
+        <th>Salary</th>
+        <th class="action-col">Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let emp of Employees">
+        <td>{{ emp.id }}</td>
+        <td class="name">{{ emp.name }}</td>
+        <td>
+          <span class="role-badge">{{ emp.role }}</span>
+        </td>
+        <td class="salary">₹ {{ emp.salary }}</td>
+        <td class="actions">
+          <button class="icon-btn edit" (click)="editemployee(emp.id)">Edit</button>
+          <button class="icon-btn delete" (click)="deleteemp(emp.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>

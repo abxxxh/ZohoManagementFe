@@ -1,0 +1,86 @@
+.parentcont {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  background-color: #f9fafb;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Left image section */
+.parentcont > div:first-child {
+  flex: 1;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parentcont img {
+  width: 90%;
+  max-width: 420px;
+}
+
+/* Right form section */
+.child {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form card */
+.child form {
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Form fields */
+.child form div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.child label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.child input {
+  height: 36px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+}
+
+.child input:focus {
+  outline: none;
+  border-color: #d93025; /* Zoho red */
+}
+
+/* Submit button */
+.child button {
+  margin-top: 12px;
+  height: 38px;
+  background-color: #d93025;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.child button:hover {
+  opacity: 0.9;
+}
+.error {
+  font-size: 12px;
+  color: #d93025;
+  margin-top: 4px;
+}

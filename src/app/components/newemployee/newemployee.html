@@ -1,0 +1,50 @@
+<div class="parentcont">
+  <div>
+    <img src="https://i.pinimg.com/736x/36/76/4c/36764cad429d97090de6e08a7ef82c7b.jpg" />
+  </div>
+
+  <div class="child">
+    <form [formGroup]="formstate" (ngSubmit)="onSubmit()">
+
+      <!-- Name -->
+      <div>
+        <label>Name</label>
+        <input type="text" formControlName="name" />
+
+        <p class="error"
+          *ngIf="formstate.get('name')?.touched && formstate.get('name')?.invalid">
+          Name is required (min 3 chars)
+        </p>
+      </div>
+
+      <!-- Role -->
+      <div>
+        <label>Role</label>
+        <input type="text" formControlName="role" />
+
+        <p class="error"
+          *ngIf="formstate.get('role')?.touched && formstate.get('role')?.invalid">
+          Role is required
+        </p>
+      </div>
+
+      <!-- Salary -->
+      <div>
+        <label>Salary</label>
+        <input type="number" formControlName="salary" />
+
+        <p class="error"
+          *ngIf="formstate.get('salary')?.touched && formstate.get('salary')?.invalid">
+          Salary must be greater than 0
+        </p>
+      </div>
+
+      <div>
+        <button type="submit" [disabled]="formstate.invalid">
+          Submit
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>

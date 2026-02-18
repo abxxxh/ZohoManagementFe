@@ -1,0 +1,42 @@
+.zoho-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 28px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Logo */
+.logo img {
+  height: 36px;
+  object-fit: contain;
+}
+
+/* Nav */
+.zoho-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.zoho-nav a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.zoho-nav a:hover {
+  color: #d93025; /* Zoho red vibe */
+}
+
+/* Active link */
+.zoho-nav a.active {
+  color: #d93025;
+  border-bottom: 2px solid #d93025;
+}
